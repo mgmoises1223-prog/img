@@ -138,7 +138,7 @@ case "$OSTYPE" in
 					SETTER="feh --bg-fill"
 				fi
 			elif [[ "$XDG_SESSION_TYPE" == 'wayland' ]]; then
-				SETTER="eval ogurictl output '*' --image"
+				SETTER="swww img"
 			fi
 			;;
 esac
@@ -148,8 +148,8 @@ display_info() {
 	if [[ "$XDG_SESSION_TYPE" == 'x11' ]]; then
 		echo -e ${ORANGE}"[*] Setting wallpaper in ${GREEN}$XDG_SESSION_TYPE ($DESKTOP_SESSION)${ORANGE} session, using : ${MAGENTA}$SETTER"
 	elif [[ "$XDG_SESSION_TYPE" == 'wayland' ]]; then
-		if [[ ! `pidof oguri` ]]; then
-			echo -e ${RED}"[*] 'oguri' daemon is not running. You must start the daemon first.\n[!] Kill 'swaybg' in sway session if the wallpaper is not getting applied."
+		if [[ ! `pidof swww-daemon` ]]; then
+			echo -e ${RED}"[*] 'swww' daemon is not running. You must start the daemon first.\n[!] Kill 'swaybg' in sway session if the wallpaper is not getting applied."
 			exit 1
 		else
 			echo -e ${ORANGE}"[*] Setting wallpaper in ${GREEN}$XDG_SESSION_TYPE ($XDG_SESSION_DESKTOP)${ORANGE} session, using : ${MAGENTA}$SETTER"
