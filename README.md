@@ -45,7 +45,8 @@ $ sudo pacman -Sy xorg-xrandr feh cronie
 $ sudo apt-get install x11-xserver-utils feh cron
 ```
 
-> For swaywm support users must install [oguri](https://github.com/vilhalmer/oguri). The `oguri` daemon must be started for the script to work. `Oguri` can be installed on Arch linux via [AUR](https://aur.archlinux.org/packages/oguri-git/).
+~~> For swaywm support users must install [oguri](https://github.com/vilhalmer/oguri). The `oguri` daemon must be started for the script to work. `Oguri` can be installed on Arch linux via [AUR](https://aur.archlinux.org/packages/oguri-git/).~~
+Oguri is unmaintained and has been archived. The recommended alternative is to use [swww](https://github.com/LGFae/swww). The `swww` daemon must be started for the script to work, and `swww` can also be installed on Arch linux via the [AUR](https://aur.archlinux.org/packages/swww-git). 
 
 ### Installation
 
